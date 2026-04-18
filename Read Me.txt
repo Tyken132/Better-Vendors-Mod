@@ -1,0 +1,4 @@
+Go to Obenseuer on Steam. Right-click>Manage>Browse Local Files. Open Obenseuer_Data\StreamingAssets and drop these files into there!
+If you ever want to remove these changes. Delete "StorageSpawnCategory" then rename "StorageSpawnCategory_Unmodified" to "StorageSpawnCategory"
+
+Made by Tyken132

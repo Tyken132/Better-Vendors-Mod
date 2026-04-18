@@ -1,0 +1,163 @@
+Changelog
+
+"ID": 30287,
+"Name": "GiftStall",
+	*Removed entire inventory
+		Common Items
+			Plushies(Dog, Boss, Spider, Dragon, Dwarf, Wizard, Bobby, Teddy, Crazy Teddy, Odd Teddy)
+			All Recipe Books (Obenseuer Mag, ARG Mag, LMAO Tables, Puuhari Mag, IC Mag. Crude and Improved Blueprints)
+			White Mask
+			Most Minitrains (Blue, Hot, Pink, Red, Yellow)
+			OS Coin Wallet
+			The Engineer Movie DVD
+		Rare Items
+			Mobile Phone 19090
+			Urn	
+			Osmo Olut Minitrain
+			Extra Spawn of all recipe books
+			Extra Spawn of all plushies
+			Detailed Blueprints
+			
+"ID": 30289,
+"Name": "Fredrik",
+		Common Items
+			None
+				-Removed
+				All Pharmacy/Omart Items (Disinfectant, Adhesive Bandages, Bleach, Face Mask, Syringes, Bandages)
+				Large Plastic Bottle
+		Rare Items
+			Cobalt-60
+			Polonium-210
+			Tablet 19080
+			Additional Mercury/Sulfuric Acid Spawn
+			Tenement A Keycard 15870 (Found under Elevator, easy to miss)
+				-Removed
+				Dosimeter
+				Plastic Parts
+				Gas Bottle
+				Industrial Fuse
+"ID": 30273,
+"Name": "Hardware Store Stall",
+		Common Items
+			None
+				-Removed
+					None
+		Rare Items
+			Limestone
+			Stainless Steel
+				-Removed
+					Matchbox
+					Batteries (AA, D)
+					Wood Log
+					Mesh
+					-1 Gas Bottle (of 2)
+					-1 Tarp (of 3)
+					
+"ID": 30285,
+"Name": "Kurahaara Stall",
+	*All Produce moved to Rare Items. All seeds added to Common items
+		Common Items
+			Apple Seeds 17610
+			Aralia Plant Seeds 10390
+			Blackcurrant Seeds 17620
+			Grape Vine Seeds 17630
+			Tobacco Plant Seeds 17600
+			Yucca Seeds 17590
+			Plastic Bucket 90010
+			Fertilizer 16170
+				-Removed
+					O-mart Produce (Kept Fresh Peas)
+		Rare Items
+			Blackcurrant Berries 17570
+			Blueberries 18210
+			Juniper Berries 14640
+			Raspberries 18200
+			Strawberries 18190
+			Bunch of Grapes 17580
+				-Removed
+					O-mart Produce
+					
+"ID": 30275,
+"Name": "Flower Stall",
+		Common Items
+			Edible Mushroom Mycelium Bag 17930
+			Red Algae 17790
+			
+"ID": 30235,
+"Name": "General Store Trader", (One Stop Shop)
+		Common Items
+			Backpack (Moved from Rare)
+			Cheap Watch (Moved from Rare)
+			Stamps 13800
+			Empty Envelope 13810
+			Moved All Bars to Common (Copper, Brass, Aluminum, Steel)
+				-Removed
+				Turnip
+				Empty Plastic Bottle
+				Osmo Olut Can
+				O-mart items (Batteries, Cheese, Match Box, Tiny Candle
+				Firewood
+				Rock
+				Plastic Trash
+				Yarn
+		Rare Items
+			Electronic Cigarette With Standard Vape 18060
+			Electronic Cigarette With Mushroom Vape 18070
+			Mussel 16860
+			Fancy Paper 19040
+				-Removed
+					Rubber Duck
+					Teddy Bear
+					Oven Cloth
+					Backpack
+					Laundry Detergent
+					Windshield Wiper Fluid
+					Smoked Salmon, Pike, Perch
+					Cheap Watch
+					Gas Bottle (Reduced Rate)
+					Moved All Bars to Common (Copper, Brass, Aluminum, Steel)
+					
+"ID": 30308,
+"Name": "OS Mining Services",					
+		Common Items
+			Iron Ore 15920
+			Asbestos Rock 15930
+			Limestone Rock 16230
+			Stainless Steel 15050
+			Rail
+				-Removed
+					Glue
+					Batteries
+		Rare Items
+			Gold Ore Rock 15940
+			50L Stainless Steel Can 17780
+				-Removed
+					Brick
+					Plastic Filament
+					Scrap Brass
+					Junk Wood
+					Firewood
+					Match Box
+					Axe
+					Sledge Hammer
+					Pickaxe
+					
+"ID": 30276,
+"Name": "CannedVegetablesStall",
+		None
+		
+"ID": 30303,
+"Name": "Anna Markkanen",		
+		None
+		
+"ID": 30309,
+"Name": "Svamppatrullen", (Mushroom Vendor in Deeluka C)
+		None
+		
+"ID": 30310,
+"Name": "Saunaklonkku",
+		None
+		
+"ID": 30311,
+"Name": "Gas Station",
+		None
